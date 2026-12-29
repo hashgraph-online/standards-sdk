@@ -11,7 +11,7 @@
 We take the security of our SDK seriously. If you discover a security vulnerability, please follow these steps:
 
 1. **Do Not** disclose the vulnerability publicly until it has been addressed by our team.
-2. Submit a detailed report of the vulnerability to support@hashgraphonline.com.
+2. Submit a detailed report of the vulnerability to support@hol.org.
 3. Include as much information as possible about the vulnerability, including:
    - Description of the issue
    - Steps to reproduce
@@ -36,4 +36,4 @@ We regularly update our dependencies and conduct security audits. All security-r
 
 ## Contact
 
-For security-related inquiries, please contact support@hashgraphonline.com.
+For security-related inquiries, please contact support@hol.org.
